@@ -1095,7 +1095,8 @@ strong {
 /*---------------------------------------
   CUSTOM FORM               
 -----------------------------------------*/
-.custom-form .form-control {
+.custom-form .form-control,
+.call-to-action .action {
   border-radius: var(--border-radius-large);
   border-width: 2px;
   box-shadow: none;
@@ -1115,7 +1116,8 @@ strong {
   padding-left: 20px;
 }
 
-.custom-form button[type="submit"] {
+.custom-form button[type="submit"],
+.call-to-action .action {
   background: var(--custom-btn-bg-color);
   border: none;
   border-radius: var(--border-radius-large);
@@ -1128,7 +1130,9 @@ strong {
 }
 
 .custom-form button[type="submit"]:hover,
-.custom-form button[type="submit"]:focus {
+.custom-form button[type="submit"]:focus,
+.call-to-action .action:hover,
+.call-to-action .action:focus {
   background: var(--custom-btn-bg-hover-color);
   border-color: transparent;
 }
