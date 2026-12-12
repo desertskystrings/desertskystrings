@@ -31,6 +31,35 @@ https://templatemo.com/tm-587-tiya-golf-club
 </head>
 
 <body>
+    <!-- Modal -->
+    <div class="modal fade" id="memberSignupModal" tabindex="-1"
+        aria-labelledby="memberSignupModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="memberSignupModalLabel">Member Signup </h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div>
+                        <a target="_blank"
+                            href="https://docs.google.com/forms/d/e/1FAIpQLSdEgmol6fM_MaOWgPjXUHdwjuRo2FXuAjAk4jusg4Vo68P8mQ/viewform?usp=header">
+                            Launch form in new tab
+                            <i class="bi bi-box-arrow-up-right"></i>
+                        </a>
+                    </div>
+                    <iframe
+                        src="https://docs.google.com/forms/d/e/1FAIpQLSdEgmol6fM_MaOWgPjXUHdwjuRo2FXuAjAk4jusg4Vo68P8mQ/viewform?embedded=true"
+                        width="100%" height="520" frameborder="0" marginheight="0"
+                        marginwidth="0">Loading…</iframe>
+                </div>
+                <div class="modal-footer call-to-action">
+                    <button type="button" class="action" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <main>
 
@@ -159,10 +188,12 @@ https://templatemo.com/tm-587-tiya-golf-club
 
         <section class="intro-section section-padding" id="intro_section">
             <div class="container">
+
                 <div class="row">
 
                     <div class="col-lg-12 col-12 text-center">
                         <h2 class="mb-lg-5 mb-4">We Are Desert Sky Strings</h2>
+
                     </div>
 
                     <div id="orgMainAbout" class="col-lg-5 col-12 me-auto mb-4 mb-lg-0">
@@ -408,56 +439,21 @@ https://templatemo.com/tm-587-tiya-golf-club
                 <div class="row">
 
                     <div class="col-lg-5 col-12">
-                        <form id="member-signup-form" class="custom-form contact-form" role="form">
-                            <h2 class="mb-4 pb-2">Become a member!</h2>
 
-                            <div class="row">
-                                <div class="col-lg-6 col-md-6 col-12">
-                                    <div class="form-floating">
-                                        <input type="text" name="name" id="name"
-                                            class="form-control" placeholder="Name" required="">
-
-                                        <label for="floatingInput">Name</label>
-                                    </div>
-                                </div>
-
-                                <div class="col-lg-6 col-md-6 col-12">
-                                    <div class="form-floating">
-                                        <input type="email" name="email" id="email"
-                                            pattern="[^ @]*@[^ @]*" class="form-control"
-                                            placeholder="Email address" required="">
-
-                                        <label for="floatingInput">Email address</label>
-                                    </div>
-                                </div>
-
-                                <div class="form-floating">
-                                    <input type="text" name="instrument" id="instrument"
-                                        class="form-control" placeholder="Instrument" required="">
-
-                                    <label for="floatingInput">Instrument</label>
-                                </div>
-
-                                <div class="form-floating">
-                                    <textarea class="form-control" id="joinMessage"
-                                        name="joinMessage" placeholder="Message details"></textarea>
-
-                                    <label for="floatingTextarea"> Message details</label>
-                                </div>
-
-                                <button type="submit" class="form-control">Submit Form</button>
-
-                                <div hidden id="member-signup-form-alert"
-                                    class="alert alert-success  fade show my-4 h6" role="alert">
-                                </div>
-                            </div>
-                        </form>
-                    </div>
-
-                    <div class="col-lg-6 col-12">
                         <h4 class="mb-4 pb-lg-2">Join our community orchestra!</h4>
 
                         <div id="orgJoinDescription"></div>
+
+                    </div>
+
+                    <div class="col-lg-6 col-12">
+                        <div class="call-to-action">
+                            <!-- Button trigger modal -->
+                            <button type="button" class="action" data-bs-toggle="modal"
+                                data-bs-target="#memberSignupModal">
+                                Sign up
+                            </button>
+                        </div>
                     </div>
 
                 </div>
